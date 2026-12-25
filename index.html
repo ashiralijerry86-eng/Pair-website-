@@ -61,7 +61,7 @@ video{width:100%;max-width:360px;border-radius:16px;display:block;margin:auto}
 <div class="stat s2"><b>1</b><span>SERVER</span></div>
 <div class="stat s3"><b><span class="dot"></span>ONLINE</b><span>STATUS</span></div>
 </div>
-<div class="tip"><img class="dpimg" alt="QUEEN-MD logo"><div>Gaana chahiye? <b>.play</b> likho 🎵</div></div>
+<div class="tip"><img class="dpimg" alt="QUEEN-MD logo"><div id="tiptext">Gaana chahiye? <b>.play</b> likho 🎵</div></div>
 
 <section class="card connect" id="pair">
 <h2>⚡ Connect your WhatsApp</h2><p class="mut">Get your pairing code in seconds</p>
@@ -153,4 +153,4 @@ s.addEventListener('playing',close);
 en.onclick=()=>{close();s.play().catch(()=>{})};
 })();
 </script>
-</body></html>
+<script>(()=>{const tips=['Gaana chahiye? <b>.play</b> likho 🎵','Video chahiye? <b>.video</b> likho 🎬','Drama dekhna hai? <b>.drama</b> likho 📺','Sticker banana hai? <b>.sticker</b> likho ✨','View once kholna hai? <b>.vv</b> likho 👀','Saari commands? <b>.menu</b> likho 📜'];let i=0;const el=document.getElementById('tiptext');setInterval(()=>{i=(i+1)%tips.length;el.innerHTML=tips[i]},3000)})();</script></body></html>
