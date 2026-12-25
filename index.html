@@ -50,7 +50,13 @@ video{width:100%;max-width:360px;border-radius:16px;display:block;margin:auto}
 #enter b{font:700 clamp(24px,7vw,32px) Cinzel,serif;letter-spacing:3px;text-align:center;padding:0 16px;animation:welcome 1.6s ease-in-out infinite alternate}
 @keyframes welcome{from{opacity:.55;transform:scale(.96)}to{opacity:1;transform:scale(1.05);text-shadow:0 0 24px #f7dc8a}}
 #enter .tap{position:absolute;left:24px;right:24px;bottom:calc(40px + env(safe-area-inset-bottom,0px));max-width:420px;margin:auto;padding:15px;border-radius:12px;background:linear-gradient(180deg,#f7dc8a,#b98b22);color:#161000;font-weight:700}
-#tiptext{transition:opacity .3s}#enter{cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation;user-select:none;-webkit-user-select:none}#enter .loadwrap{width:min(300px,78vw);text-align:center}#enter .loadbar{height:10px;border:1px solid #f5d67b;border-radius:20px;overflow:hidden;background:#222}#enter .loadbar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#b98b22,#f7dc8a);border-radius:20px;transition:width .05s linear}#enter #loadpct{display:block;margin-top:10px;font:700 20px Poppins,Arial;color:#f7dc8a}#enter .tap[hidden]{display:none}#enter .tap{text-align:center;animation:tapPulse 1s ease-in-out infinite alternate}@keyframes tapPulse{from{transform:scale(.98)}to{transform:scale(1.03)}}button,.pill,.stat,.card,.tip,.server{background:linear-gradient(180deg,#f7dc8a,#b98b22)!important;color:#161000!important}button *,.pill *,.stat *,.card *,.tip *,.server *{color:#161000!important}nav{background:#111!important}nav a{color:#f7dc8a!important}</style></head><body>
+#tiptext{transition:opacity .3s}#enter{cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation;user-select:none;-webkit-user-select:none}#enter .loadwrap{width:min(300px,78vw);text-align:center}#enter .loadbar{height:10px;border:1px solid #f5d67b;border-radius:20px;overflow:hidden;background:#222}#enter .loadbar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#b98b22,#f7dc8a);border-radius:20px;transition:width .05s linear}#enter #loadpct{display:block;margin-top:10px;font:700 20px Poppins,Arial;color:#f7dc8a}#enter .tap[hidden]{display:none}#enter .tap{text-align:center;animation:tapPulse 1s ease-in-out infinite alternate}@keyframes tapPulse{from{transform:scale(.98)}to{transform:scale(1.03)}}button,.pill,.stat,.card,.tip,.server{background:linear-gradient(180deg,#f7dc8a,#b98b22)!important;color:#161000!important}button *,.pill *,.stat *,.card *,.tip *,.server *{color:#161000!important}nav{background:#111!important}nav a{color:#f7dc8a!important}
+.phone .bub{color:#e9edef!important}.phone .me{color:#e7ffdb!important}.phone .phead,.phone .phead b{color:#fff!important}.phone .phead small{color:#25d366!important}.phone .pinput{color:#e9edef!important}.phone .typing{color:#aebac1!important}
+.vophoto{position:relative;width:170px;height:170px;border-radius:10px;overflow:hidden}
+.vophoto img{width:100%;height:100%;object-fit:cover;filter:blur(14px) brightness(.7);transform:scale(1.15)}
+.vophoto span{position:absolute;inset:0;display:grid;place-items:center;color:#fff!important;font-weight:700;font-size:15px;text-shadow:0 1px 6px #000}
+.openphoto{width:170px;height:170px;border-radius:10px;object-fit:cover;display:block;margin-bottom:6px}
+</style></head><body>
 <main id="home">
 <div style="position:relative;width:110px;margin:0 auto 10px"><img class="dpimg" alt="QUEEN-MD logo" style="width:110px;height:110px;border-radius:50%;object-fit:cover;border:3px solid #f7dc8a;display:block"><a href="https://ashu-md-nu.vercel.app/" target="_blank" rel="noopener" style="position:absolute;left:-58px;top:72px;background:linear-gradient(180deg,#f7dc8a,#b98b22);color:#161000;font:800 11px Poppins,Arial;padding:7px 10px;border-radius:20px;text-decoration:none;box-shadow:0 4px 12px #0008;white-space:nowrap">ASHU-MD</a></div><h1>QUEEN-MD</h1><p class="sub">WhatsApp Pair Code Generator</p>
 <p class="tag">Link the bot to your WhatsApp with a secure pairing code, then unlock <span id="typed"></span><span class="cursor">|</span></p>
@@ -93,7 +99,13 @@ video{width:100%;max-width:360px;border-radius:16px;display:block;margin:auto}
 .pinput span{flex:1;min-height:18px}.pinput i{font-style:normal;color:#25d366;font-size:17px}
 .caret{display:inline-block;width:2px;height:15px;background:#25d366;vertical-align:-2px;animation:blink .7s steps(1) infinite}
 @keyframes blink{50%{opacity:0}}
-button,.pill,.stat,.card,.tip,.server{background:linear-gradient(180deg,#f7dc8a,#b98b22)!important;color:#161000!important}button *,.pill *,.stat *,.card *,.tip *,.server *{color:#161000!important}nav{background:#111!important}nav a{color:#f7dc8a!important}</style>
+button,.pill,.stat,.card,.tip,.server{background:linear-gradient(180deg,#f7dc8a,#b98b22)!important;color:#161000!important}button *,.pill *,.stat *,.card *,.tip *,.server *{color:#161000!important}nav{background:#111!important}nav a{color:#f7dc8a!important}
+.phone .bub{color:#e9edef!important}.phone .me{color:#e7ffdb!important}.phone .phead,.phone .phead b{color:#fff!important}.phone .phead small{color:#25d366!important}.phone .pinput{color:#e9edef!important}.phone .typing{color:#aebac1!important}
+.vophoto{position:relative;width:170px;height:170px;border-radius:10px;overflow:hidden}
+.vophoto img{width:100%;height:100%;object-fit:cover;filter:blur(14px) brightness(.7);transform:scale(1.15)}
+.vophoto span{position:absolute;inset:0;display:grid;place-items:center;color:#fff!important;font-weight:700;font-size:15px;text-shadow:0 1px 6px #000}
+.openphoto{width:170px;height:170px;border-radius:10px;object-fit:cover;display:block;margin-bottom:6px}
+</style>
 <div class="phone">
 <div class="phead"><img class="dpimg" alt=""><div><b>QUEEN-MD 🎀</b><small>online</small></div></div>
 <div class="pchat" id="pchat"></div>
@@ -101,18 +113,19 @@ button,.pill,.stat,.card,.tip,.server{background:linear-gradient(180deg,#f7dc8a,
 </div>
 <script>
 (()=>{const chat=document.getElementById('pchat'),type=document.getElementById('ptype');
+const dpSrc=()=>document.querySelector('.phead img').src;
 const scenes=[
 {cmd:'.owner',reply:'👑 *QUEEN-MD OWNER* 👑\n\n👤 Owner: Ashu\n🤖 Bot: QUEEN-MD\n🎀 Powered by Ashu'},
-{cmd:'.menu',reply:'🎀 *QUEEN-MD MENU* 🎀\n\n🎵 .play — gaana suno\n🎬 .video — video download\n👀 .vv — view once kholo\n✨ .sticker — sticker banao\n📺 .drama — drama dekho\n⚡ .ping — speed check'},
-{cmd:'.vv',reply:'👀 View once khul gaya!\n\n📸 Photo upar bhej di hai ✅\n🎀 POWERED BY QUEEN-MD'}];
+{cmd:'.menu',reply:'🎀 *QUEEN-MD MENU* 🎀\n👑 Owner: Ashu\n⚡ Commands: 205\n━━━━━━━━━━\n🎵 .play — gaana suno\n🎬 .video — video download\n📺 .drama — drama dekho\n👀 .vv — view once kholo\n✨ .sticker — sticker banao\n🤖 .ai — AI se sawal\n⚡ .ping — speed check\n👑 .owner — owner info\n━━━━━━━━━━\n🎀 POWERED BY QUEEN-MD'},
+{cmd:'.vv',pre:()=>'<div class="vophoto"><img src="'+dpSrc()+'" alt=""><span>👁 View once</span></div>',replyHtml:()=>'<img class="openphoto" src="'+dpSrc()+'" alt="">👀 View once khul gaya! ✅\n🎀 POWERED BY QUEEN-MD'}];
 const wait=ms=>new Promise(r=>setTimeout(r,ms));
-const bub=(cls,txt)=>{const d=document.createElement('div');d.className='bub '+cls;d.textContent=txt;const s=document.createElement('small');s.textContent=cls==='me'?'11:25 ✓✓':'11:25';d.appendChild(s);chat.appendChild(d);return d};
+const bub=(cls,txt,isHtml)=>{const d=document.createElement('div');d.className='bub '+cls;if(isHtml)d.innerHTML=txt;else d.textContent=txt;const s=document.createElement('small');s.textContent=cls==='me'?'11:25 ✓✓':'11:25';d.appendChild(s);chat.appendChild(d);return d};
 (async()=>{while(true){chat.innerHTML='';for(const sc of scenes){
-type.textContent='';await wait(500);
+type.textContent='';await wait(500);if(sc.pre){bub('bot',sc.pre(),true);await wait(1400)}
 for(const ch of sc.cmd){type.textContent+=ch;await wait(150)}
 await wait(450);bub('me',sc.cmd);type.textContent='';await wait(650);
 const t=document.createElement('div');t.className='typing';t.textContent='•••';chat.appendChild(t);
-await wait(1100);t.remove();bub('bot',sc.reply);await wait(2400);
+await wait(1100);t.remove();if(sc.replyHtml)bub('bot',sc.replyHtml(),true);else bub('bot',sc.reply);await wait(2800);
 }await wait(1200)}})();
 })();
 </script>
