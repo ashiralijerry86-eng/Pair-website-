@@ -102,7 +102,7 @@ s.onplay=()=>{b.classList.remove('off');ev.forEach(v=>document.removeEventListen
 s.onpause=()=>b.classList.add('off');
 
 b.onclick=()=>s.paused?s.play().catch(()=>{}):s.pause();
-ev.forEach(v=>document.addEventListener(v,first));
+
 s.play().catch(()=>{});const en=document.getElementById('enter');
 const close=()=>en.hidden=true;
 s.addEventListener('playing',close);
