@@ -155,4 +155,4 @@ en.addEventListener('pointerdown',()=>open());
 en.addEventListener('click',()=>open());
 })();
 </script>
-<script>(()=>{const tips=['Gaana chahiye? <b>.play</b> likho 🎵','Video chahiye? <b>.video</b> likho 🎬','Drama dekhna hai? <b>.drama</b> likho 📺','Sticker banana hai? <b>.sticker</b> likho ✨','View once kholna hai? <b>.vv</b> likho 👀','Saari commands? <b>.menu</b> likho 📜'];let i=0;const el=document.getElementById('tiptext');setInterval(()=>{i=(i+1)%tips.length;el.style.opacity=0;setTimeout(()=>{el.innerHTML=tips[i];el.style.opacity=1},300)},3000)})();</script></body></html>
+<script>(()=>{const tips=['Gaana chahiye? .play likho 🎵','Video chahiye? .video likho 🎬','Drama dekhna hai? .drama likho 📺','Sticker banana hai? .sticker likho ✨','View once kholna hai? .vv likho 👀','Saari commands? .menu likho 📜'];const el=document.getElementById('tiptext');let ti=0,ci=0,del=false;const tick=()=>{const t=tips[ti];ci+=del?-1:1;el.textContent=t.slice(0,ci);let wait=del?25:55;if(!del&&ci===t.length){wait=1600;del=true}else if(del&&ci===0){del=false;ti=(ti+1)%tips.length;wait=300}setTimeout(tick,wait)};tick()})();</script></body></html>
