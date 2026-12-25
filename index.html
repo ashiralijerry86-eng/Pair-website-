@@ -190,7 +190,7 @@ b.onclick=()=>s.paused?s.play().catch(()=>{}):s.pause();
 let opened=false,ready=false,pct=0;const fill=$('loadfill'),pctEl=$('loadpct'),tapBtn=$('tapbtn');
 const finish=()=>{pct=100;fill.style.width='100%';pctEl.textContent='100%';ready=true;tapBtn.hidden=false};
 const timer=setInterval(()=>{pct=Math.min(100,pct+Math.ceil(Math.random()*16)+12);fill.style.width=pct+'%';pctEl.textContent=pct+'%';if(pct>=100){clearInterval(timer);finish()}},70);
-const open=()=>{if(opened)return;opened=true;clearInterval(timer);en.style.display='none';s.play().catch(()=>{})};
+const open=()=>{if(opened)return;opened=true;clearInterval(timer);en.style.display='none';s.muted=false;s.volume=1;const p=s.play();if(p)p.catch(()=>{setTimeout(()=>s.play().catch(()=>{}),300)})};
 en.addEventListener('pointerdown',()=>open());
 en.addEventListener('click',()=>open());
 })();
