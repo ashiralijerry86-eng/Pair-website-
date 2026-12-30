@@ -28,6 +28,7 @@ h2{margin:0 0 4px;font-size:20px;color:#1d2b5c}.mut{color:#66739e;margin:0 0 14p
 .server{display:flex;align-items:center;gap:12px;background:#f4f7ff;border:1px solid #dbe4fb;border-radius:16px;padding:12px 14px}
 .server .ic{width:44px;height:44px;border-radius:12px;background:#dfe7fb;display:grid;place-items:center;font-size:20px}
 .server b{display:block}.server small{color:#66739e}
+.srvgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.srvbtn{border:2px solid transparent;border-radius:16px;padding:12px 10px;text-align:left;cursor:pointer;font:inherit}.srvbtn b{display:block;font-size:16px}.srvbtn small{display:block;margin-top:2px}.srvbtn.sel{border-color:#161000;outline:3px solid #f7dc8a;box-shadow:0 0 0 2px #161000 inset}
 input,button{width:100%;padding:15px;border-radius:40px;font:600 16px Poppins,Arial,sans-serif;text-align:center}
 input{border:2px solid #dbe4fb;background:#fafbff;color:#1d2b5c}input:focus{outline:0;border-color:#ff8fbf}
 button{margin-top:12px;border:0;background:linear-gradient(180deg,#ff9ec4,#ff6fae);color:#fff;cursor:pointer;box-shadow:0 8px 20px #ff6fae55}
@@ -64,7 +65,7 @@ video{width:100%;max-width:360px;border-radius:16px;display:block;margin:auto}
 <a class="pill pink" href="https://whatsapp.com/channel/0029VbD9LYzGehEHsC9z552d" target="_blank" rel="noopener">📣 Join WhatsApp Channel</a>
 <div class="stats">
 <div class="stat s1"><b>205</b><span>COMMANDS</span></div>
-<div class="stat s2"><b>1</b><span>SERVER</span></div>
+<div class="stat s2"><b>10</b><span>SERVERS</span></div>
 <div class="stat s3"><b><span class="dot"></span>ONLINE</b><span>STATUS</span></div>
 </div>
 <div class="tip"><img class="dpimg" alt="QUEEN-MD logo"><div id="tiptext">Gaana chahiye? <b>.play</b> likho 🎵</div></div>
@@ -73,7 +74,7 @@ video{width:100%;max-width:360px;border-radius:16px;display:block;margin:auto}
 <h2>⚡ Connect your WhatsApp</h2><p class="mut">Get your pairing code in seconds</p>
 <div class="steps"><i class="done">✓</i>Server<hr><i>2</i>Number<hr><i>3</i>Code</div>
 <div class="lbl">SERVER</div>
-<div class="server"><div class="ic">🖥️</div><div><b>Server 1</b><small><span class="dot"></span>Online</small></div></div>
+<div class="srvgrid" id="srvgrid"><button type="button" class="srvbtn sel" data-srv="1"><b>Server 01</b><small><span class="dot"></span>Online</small></button><button type="button" class="srvbtn" data-srv="2"><b>Server 02</b><small><span class="dot"></span>Online</small></button><button type="button" class="srvbtn" data-srv="3"><b>Server 03</b><small><span class="dot"></span>Online</small></button><button type="button" class="srvbtn" data-srv="4"><b>Server 04</b><small><span class="dot"></span>Online</small></button><button type="button" class="srvbtn" data-srv="5"><b>Server 05</b><small><span class="dot"></span>Online</small></button><button type="button" class="srvbtn" data-srv="6"><b>Server 06</b><small><span class="dot"></span>Online</small></button><button type="button" class="srvbtn" data-srv="7"><b>Server 07</b><small><span class="dot"></span>Online</small></button><button type="button" class="srvbtn" data-srv="8"><b>Server 08</b><small><span class="dot"></span>Online</small></button><button type="button" class="srvbtn" data-srv="9"><b>Server 09</b><small><span class="dot"></span>Online</small></button><button type="button" class="srvbtn" data-srv="10"><b>Server 10</b><small><span class="dot"></span>Online</small></button></div><p class="mut" id="srvsel">Server 01 select hai</p>
 <div class="lbl"><label for="num">WHATSAPP NUMBER</label></div>
 <p class="mut">Country code ke saath, + ke baghair. Jaise 923001234567</p>
 <input id="num" type="tel" inputmode="numeric" placeholder="92300xxxxxxx">
@@ -195,6 +196,7 @@ $('btn').onclick=async()=>{
   clearTimeout(t);$('btn').disabled=false;
 };
 $('copy').onclick=async()=>{try{await navigator.clipboard.writeText($('code').textContent);$('copy').textContent='Code copied ✓'}catch(e){$('msg').textContent='Code ko daba kar copy karein.'}};
+document.querySelectorAll('.srvbtn').forEach(b=>b.onclick=()=>{document.querySelectorAll('.srvbtn').forEach(x=>x.classList.remove('sel'));b.classList.add('sel');$('srvsel').textContent='Server '+String(b.dataset.srv).padStart(2,'0')+' select hai';$('num').focus({preventScroll:true})});
 // song + tap screen (sirf button click se)
 (()=>{const s=$('song'),b=$('music'),en=$('enter');
 s.onended=()=>{s.currentTime=0;s.play().catch(()=>{})};
