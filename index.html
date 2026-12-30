@@ -117,8 +117,8 @@ button,.pill,.stat,.card,.tip,.server{background:linear-gradient(180deg,#f7dc8a,
 (()=>{const chat=document.getElementById('pchat'),type=document.getElementById('ptype');
 const dpSrc=()=>document.querySelector('.phead img').src;
 const scenes=[
-{cmd:'.owner',reply:'👑 *QUEEN-MD OWNER* 👑\n\n👤 Owner: Ashu\n🤖 Bot: QUEEN-MD\n🎀 Powered by Ashu'},
-{cmd:'.menu',reply:'🎀 *QUEEN-MD MENU* 🎀\n👑 Owner: Ashu\n⚡ Commands: 205\n━━━━━━━━━━\n🎵 .play — gaana suno\n🎬 .video — video download\n📺 .drama — drama dekho\n👀 .vv — view once kholo\n✨ .sticker — sticker banao\n🤖 .ai — AI se sawal\n⚡ .ping — speed check\n👑 .owner — owner info\n━━━━━━━━━━\n🎀 POWERED BY QUEEN-MD'},
+{cmd:'.owner',reply:'👑 *QUEEN-MD OWNER* 👑\n\n👤 Owner: 𝗔𝗦𝗛𝗨\n🤖 Bot: QUEEN-MD\n🎀 Powered by 𝗔𝗦𝗛𝗨'},
+{cmd:'.menu',reply:'🎀 *QUEEN-MD MENU* 🎀\n👑 Owner: 𝗔𝗦𝗛𝗨\n⚡ Commands: 205\n━━━━━━━━━━\n🎵 .play — gaana suno\n🎬 .video — video download\n📺 .drama — drama dekho\n👀 .vv — view once kholo\n✨ .sticker — sticker banao\n🤖 .ai — AI se sawal\n⚡ .ping — speed check\n👑 .owner — owner info\n━━━━━━━━━━\n🎀 POWERED BY QUEEN-MD'},
 {cmd:'.vv',pre:()=>'<div style="font-size:12px;opacity:.8;margin-bottom:4px">↪ Forwarded</div><div class="vophoto"><img src="'+dpSrc()+'" alt=""><span><i style=\"display:grid;place-items:center;width:44px;height:44px;border:2px solid #fff;border-radius:50%;font-style:normal;font-size:20px;margin:0 auto 6px\">1</i>Photo</span></div>',replyHtml:()=>'<img class="openphoto" src="'+dpSrc()+'" alt="">👀 View once khul gaya! ✅\n🎀 POWERED BY QUEEN-MD'}];
 const wait=ms=>new Promise(r=>setTimeout(r,ms));
 const bub=(cls,txt,isHtml)=>{const d=document.createElement('div');d.className='bub '+cls;if(isHtml)d.innerHTML=txt;else d.textContent=txt;const s=document.createElement('small');s.textContent=cls==='me'?'11:25 ✓✓':'11:25';d.appendChild(s);chat.appendChild(d);return d};
@@ -145,7 +145,7 @@ await wait(1100);t.remove();if(sc.replyHtml)bub('bot',sc.replyHtml(),true);else 
 <div class="cmd"><b>.ai</b><small>AI se sawal poochho</small></div>
 </div></section>
 
-<section class="card owner" id="owner"><h2>👑 Owner</h2><img class="dpimg" alt="QUEEN-MD logo"><p class="mut" style="margin-top:10px">Owner: <b>Ashu</b><br>QUEEN-MD by Ashu 🎀</p>
+<section class="card owner" id="owner"><h2>👑 Owner</h2><img class="dpimg" alt="QUEEN-MD logo"><p class="mut" style="margin-top:10px">Owner: <b>𝗔𝗦𝗛𝗨</b><br>QUEEN-MD by 𝗔𝗦𝗛𝗨 🎀</p>
 <a class="pill pink" href="https://wa.me/923227994816" target="_blank" rel="noopener">📱 Owner Number</a></section>
 
 <section class="card" id="faq"><h2>❓ FAQ — Aam Sawal</h2>
