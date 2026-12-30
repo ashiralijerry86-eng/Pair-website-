@@ -66,7 +66,7 @@ video{width:100%;max-width:360px;border-radius:16px;display:block;margin:auto}
 <div class="stats">
 <div class="stat s1"><b>205</b><span>COMMANDS</span></div>
 <div class="stat s2"><b>10</b><span>SERVERS</span></div>
-<div class="stat s3"><b><span class="dot"></span>ONLINE</b><span>STATUS</span></div>
+<div class="stat s3"><b><span class="dot"></span><span id="sessionsCount">—</span></b><span>SESSIONS</span></div>
 </div>
 <div class="tip"><img class="dpimg" alt="QUEEN-MD logo"><div id="tiptext">Gaana chahiye? <b>.play</b> likho 🎵</div></div>
 
@@ -210,4 +210,4 @@ en.addEventListener('pointerdown',()=>open());
 en.addEventListener('click',()=>open());
 })();
 </script>
-<script>(()=>{const tips=['Gaana chahiye? .play likho 🎵','Video chahiye? .video likho 🎬','Drama dekhna hai? .drama likho 📺','Sticker banana hai? .sticker likho ✨','View once kholna hai? .vv likho 👀','Saari commands? .menu likho 📜'];const el=document.getElementById('tiptext');let ti=0,ci=0,del=false;const tick=()=>{const t=tips[ti];ci+=del?-1:1;el.textContent=t.slice(0,ci);let wait=del?25:55;if(!del&&ci===t.length){wait=1600;del=true}else if(del&&ci===0){del=false;ti=(ti+1)%tips.length;wait=300}setTimeout(tick,wait)};tick()})();</script></body></html>
+<script>(()=>{const tips=['Gaana chahiye? .play likho 🎵','Video chahiye? .video likho 🎬','Drama dekhna hai? .drama likho 📺','Sticker banana hai? .sticker likho ✨','View once kholna hai? .vv likho 👀','Saari commands? .menu likho 📜'];const el=document.getElementById('tiptext');let ti=0,ci=0,del=false;const tick=()=>{const t=tips[ti];ci+=del?-1:1;el.textContent=t.slice(0,ci);let wait=del?25:55;if(!del&&ci===t.length){wait=1600;del=true}else if(del&&ci===0){del=false;ti=(ti+1)%tips.length;wait=300}setTimeout(tick,wait)};tick()})();</script><script>(()=>{const el=document.getElementById('sessionsCount');if(!el)return;const load=async()=>{try{const r=await fetch('https://web-production-817a2943.up.railway.app/api/panel',{cache:'no-store'});if(!r.ok)throw 0;const d=await r.json();let n=null;if(Array.isArray(d.numbers))n=d.numbers.filter(x=>x&&x.connected).length;else if(typeof d.pairedCount==='number')n=d.pairedCount;if(n!==null)el.textContent=n}catch(e){}};load();setInterval(load,30000)})();</script></body></html>
